@@ -5,12 +5,12 @@
 # How the board is used: docs/wiki/How-This-Project-Is-Planned.md
 version: 1
 project:
-  owner: ChiefGyk3D
+  owner: Cduff1174
   owner_type: user
-  number: 4
+  number: 2
   title: Clouds Against Humanity
 repositories:
-  - owner: ChiefGyk3D
+  - owner: Cduff1174
     name: Clouds-Against-Humanity
     default_area: Learning and wiki
     area_rules:
@@ -87,6 +87,8 @@ fields:
     type: single_select
     options:
       - {name: Claude, color: ORANGE, description: "Claude lead or a Claude subagent"}
+      - {name: Gemini, color: BLUE, description: "Google Gemini via AI Studio / SAFO client"}
+      - {name: Hermes, color: YELLOW, description: "hermes autonomoua agent runtime"}
       - {name: Codex, color: GREEN, description: "OpenAI Codex"}
       - {name: Copilot, color: BLUE, description: "GitHub Copilot coding agent"}
       - {name: You, color: PURPLE, description: "The maintainer"}
